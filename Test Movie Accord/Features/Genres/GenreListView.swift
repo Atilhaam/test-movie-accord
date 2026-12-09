@@ -55,7 +55,6 @@ struct GenreListView: View {
 private struct GenreTile: View {
     let genre: MovieGenre
 
-    // TMDB genre IDs stay consistent across translated genre names.
     private var artwork: (symbol: String, tint: Color) {
         switch genre.id {
         case 28: ("bolt.fill", .orange)
