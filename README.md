@@ -17,7 +17,7 @@ A SwiftUI movie discovery app built with VIPER and powered by TMDB. Browse popul
    //
 
    enum LocalSecrets {
-       static let tmdbReadToken = "YOUR_TMDB_READ_ACCESS_TOKEN"
+       static let tmdbReadToken = "TMDB_ACCESS_TOKEN"
    }
    ```
 
