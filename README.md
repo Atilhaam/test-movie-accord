@@ -6,7 +6,7 @@ A SwiftUI movie discovery app built with VIPER and powered by TMDB. Browse popul
 
 1. Clone this repository and open `Test Movie Accord.xcodeproj` in Xcode.
 2. In `Test Movie Accord/Core`, create `LocalSecrets.swift` alongside `APIClient.swift`. Select the **Test Movie Accord** app target under **Target Membership**.
-3. Add the code below. Replace the placeholder with a TMDB **API Read Access Token**. Paste the token value without the `Bearer` prefix.
+3. Add the code below. Replace the placeholder with a TMDB **API Read Access Token**. Paste the token value.
 
    ```swift
    //
