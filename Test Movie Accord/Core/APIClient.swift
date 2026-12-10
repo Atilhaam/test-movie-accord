@@ -25,7 +25,7 @@ final class ApiClient {
             method: method,
             parameters: parameters,
             headers: [
-                .authorization(bearerToken: LocalSecrets.tmdbReadToken),
+                .authorization(bearerToken: LocalToken.tmdbReadToken),
                 .accept("application/json")
             ]
         )
@@ -35,3 +35,7 @@ final class ApiClient {
     }
     
 }
+enum LocalToken {
+    static let tmdbReadToken = "eyJhbGciOiJIUzI1NiJ9.eyJhdWQiOiI3YTAzOTAwNTZmYzg5ZGQ2NDdhMTcwMjE3N2Y1YWRhYiIsIm5iZiI6MTYyMTM4NTc1NC43Nzc5OTk5LCJzdWIiOiI2MGE0NjIxYWY5MTgzYTAwM2Y4OWEzMTAiLCJzY29wZXMiOlsiYXBpX3JlYWQiXSwidmVyc2lvbiI6MX0.Bu6I4PLkRpNNJaSLZ8L1vBIFRSWWoFDl_gsFCP6jc9s"
+}
+
