@@ -7,7 +7,6 @@ A SwiftUI movie discovery app built with VIPER and powered by TMDB. Browse popul
 1. Clone this repository and open `Test Movie Accord.xcodeproj` in Xcode.
 2. Select an iPhone simulator running **iOS 26.2 or later** and press **⌘R**.
 
-`LocalSecrets.swift` is ignored by Git. Keep the real token in that local file.
 
 ## Test the main flow
 
